@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GATE DA Probability — Quick Check</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+    body { max-width: 850px; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; }
+    fieldset { border: 1px solid #8888; border-radius: .6rem; margin: 1rem 0; padding: 1rem; }
+    legend { font-weight: 700; padding: 0 .4rem; }
+    label { display: block; margin: .5rem 0; cursor: pointer; }
+    button { padding: .65rem 1rem; margin: .5rem .5rem .5rem 0; cursor: pointer; }
+    #result { font-weight: 700; margin-top: 1rem; }
+    .explanation { margin-top: .5rem; padding: .6rem; border-left: 3px solid currentColor; }
+    :focus-visible { outline: 3px solid #2684ff; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>GATE DA — Probability quick-check</h1>
+    <p>Choose one answer per question, then check your score. These are original practice questions, not PYQs.</p>
+    <form id="quiz">
+      <fieldset data-answer="b" data-explanation="P(A complement)=1−P(A)=0.6.">
+        <legend>1. If P(A)=0.4, what is P(Aᶜ)?</legend>
+        <label><input type="radio" name="q1" value="a"> 0.4</label>
+        <label><input type="radio" name="q1" value="b"> 0.6</label>
+        <label><input type="radio" name="q1" value="c"> 1.4</label>
+      </fieldset>
+      <fieldset data-answer="c" data-explanation="P(A|B)=P(A intersection B)/P(B)=0.12/0.3=0.4. (Option C is 0.4.)">
+        <legend>2. If P(A∩B)=0.12 and P(B)=0.3, find P(A|B).</legend>
+        <label><input type="radio" name="q2" value="a"> 0.12</label>
+        <label><input type="radio" name="q2" value="b"> 0.3</label>
+        <label><input type="radio" name="q2" value="c"> 0.4</label>
+      </fieldset>
+      <fieldset data-answer="a" data-explanation="For Bernoulli(p), Var(X)=p(1−p)=0.2×0.8=0.16.">
+        <legend>3. A Bernoulli variable has p=0.2. What is its variance?</legend>
+        <label><input type="radio" name="q3" value="a"> 0.16</label>
+        <label><input type="radio" name="q3" value="b"> 0.2</label>
+        <label><input type="radio" name="q3" value="c"> 0.8</label>
+      </fieldset>
+      <fieldset data-answer="b" data-explanation="For Binomial(n,p), E[X]=np=3 and Var(X)=np(1−p)=2.1.">
+        <legend>4. X~Binomial(10,0.3). What is Var(X)?</legend>
+        <label><input type="radio" name="q4" value="a"> 3</label>
+        <label><input type="radio" name="q4" value="b"> 2.1</label>
+        <label><input type="radio" name="q4" value="c"> 0.21</label>
+      </fieldset>
+      <fieldset data-answer="c" data-explanation="For X~N(μ,σ²), standardize with Z=(X−μ)/σ. Here Z=(14−10)/2=2.">
+        <legend>5. X~N(10,4). What is the standardized value at X=14?</legend>
+        <label><input type="radio" name="q5" value="a"> 1</label>
+        <label><input type="radio" name="q5" value="b"> 4</label>
+        <label><input type="radio" name="q5" value="c"> 2</label>
+      </fieldset>
+      <button type="button" id="check">Check answers</button>
+      <button type="reset" id="reset">Reset</button>
+    </form>
+    <p id="result" role="status" aria-live="polite"></p>
+    <section id="explanations" aria-label="Answer explanations"></section>
+  </main>
+  <script>
+    const quiz = document.getElementById('quiz');
+    document.getElementById('check').addEventListener('click', () => {
+      const items = [...quiz.querySelectorAll('fieldset')];
+      let score = 0;
+      const explanations = document.getElementById('explanations');
+      explanations.replaceChildren();
+      items.forEach((item, index) => {
+        const selected = item.querySelector('input:checked');
+        const correct = selected && selected.value === item.dataset.answer;
+        if (correct) score++;
+        const p = document.createElement('p');
+        p.className = 'explanation';
+        p.textContent = `Question ${index + 1}: ${correct ? 'Correct.' : 'Review.'} ${item.dataset.explanation}`;
+        explanations.appendChild(p);
+      });
+      document.getElementById('result').textContent = `Score: ${score} / ${items.length}`;
+    });
+    document.getElementById('reset').addEventListener('click', () => {
+      document.getElementById('result').textContent = '';
+      document.getElementById('explanations').replaceChildren();
+    });
+  </script>
+</body>
+</html>
