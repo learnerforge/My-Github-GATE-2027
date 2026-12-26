@@ -1,0 +1,26 @@
+name: Markdown and Mermaid quality
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  markdown:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check trailing whitespace and conflict markers
+        run: |
+          if grep -RInE '^(<<<<<<<|=======|>>>>>>>)' --include='*.md' .; then exit 1; fi
+          if grep -RInE '[[:blank:]]+$' --include='*.md' .; then exit 1; fi
+      - name: Check Mermaid fences are paired
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          failed = False
+          for path in Path('.').rglob('*.md'):
+              text = path.read_text(encoding='utf-8')
+              if text.count('```mermaid') > text.count('```') // 2:
+                  print(f'Unbalanced Mermaid fence: {path}')
+                  failed = True
+          raise SystemExit(1 if failed else 0)
+          PY
