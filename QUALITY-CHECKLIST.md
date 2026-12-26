@@ -1,0 +1,12 @@
+# Quality checklist
+- [ ] Exact official syllabus mapping
+- [ ] Prerequisites, definitions and notation are clear
+- [ ] Formulas include assumptions and boundary cases
+- [ ] Derivation and fully worked example included where useful
+- [ ] Mermaid diagram renders and adds explanatory value
+- [ ] Self-check includes answer reveal and explanation
+- [ ] PYQs include verified year/session/question metadata
+- [ ] Original practice is explicitly labelled
+- [ ] Answers independently recomputed or checked against official key
+- [ ] Common traps and revision summary included
+- [ ] Relative links resolve
