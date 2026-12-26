@@ -81,7 +81,7 @@ P(n,r)=n$n-1$\cdots$n-r+1$=\frac{n!}{$n-r$!}.
 *Worked example:* Gold, silver and bronze are awarded among 8 distinct finalists. The awards are different, so order matters:
 
 \[
-P$8,3$=8\times7\times6=336.
+P(8,3)=8\times7\times6=336.
 \]
 
 ### 3.3 Repetition allowed in ordered positions
@@ -117,7 +117,7 @@ If $n$ objects contain groups of indistinguishable objects of sizes $n_1,n_2,\ld
 For $n$ distinct people around a circular table, where rotations are considered the same arrangement and reflections are considered different,
 
 \[
-$n-1$!.
+$(n-1)!$.
 \]
 
 **Reason:** fix one person as an anchor to remove the $n$ rotational copies; arrange the remaining $n-1$ people.
@@ -129,22 +129,22 @@ Do not use this formula if seats are labelled, or if mirror-image arrangements a
 Selecting $r$ distinct objects from $n$, without repetition:
 
 \[
-{n\choose r}=C(n,r)=\frac{n!}{r!$n-r$!},\qquad 0\leq r\leq n.
+{n\choose r}=C(n,r)=\frac{n!}{r!(n-r)!},\qquad 0\leq r\leq n.
 \]
 
-**Derivation from permutations:** (P(n,r)) counts ordered selections. Each unordered group of $r$ objects is counted $r!$ times, once for every internal ordering. Therefore
+**Derivation from permutations:** $P(n,r)$ counts ordered selections. Each unordered group of $r$ objects is counted $r!$ times, once for every internal ordering. Therefore
 
 \[
-C(n,r)=\frac{P(n,r)}{r!}=\frac{n!}{r!$n-r$!}.
+C(n,r)=\frac{P(n,r)}{r!}=\frac{n!}{r!(n-r)!}.
 \]
 
 *Worked example:* Select a 3-person committee from 8 people. Committee positions are not distinguished, so
 
 \[
-C$8,3$=\frac{8\times7\times6}{3\times2\times1}=56.
+C(8,3)=\frac{8\times7\times6}{3\times2\times1}=56.
 \]
 
-If the committee must have a chairperson, first choose the chair $8 ways$, then choose 2 other members from 7: (8C$7,2$=168). The chair role makes the selection structured; it is not just an ordinary committee.
+If the committee must have a chairperson, first choose the chair (8 ways), then choose 2 other members from 7: $8C(7,2)=168$. The chair role makes the selection structured; it is not just an ordinary committee.
 
 ### 4.1 Important identities
 
@@ -204,7 +204,7 @@ If all three variables must be positive, the count is
 
 ## 6. Inclusion–exclusion and complement counting
 
-For two finite sets (A,B),
+For two finite sets $A$ and $B$, 
 
 \[
 |A\cup B|=|A|+|B|-|A\cap B|.
@@ -222,7 +222,7 @@ For three sets,
 
 Subtract intersections because they were counted more than once; add the triple intersection back because it was then subtracted too many times.
 
-For a finite sample space (S), the complement principle is
+For a finite sample space $S$,  the complement principle is
 
 \[
 |A|=|S|-|A^c|.
@@ -234,7 +234,7 @@ This is often efficient for “at least one”, “not all”, or “product is 
 
 ## 7. Counting-based probability
 
-If a finite sample space has (N) equally likely outcomes and an event has $m$ favourable outcomes, then
+If a finite sample space has $N$ equally likely outcomes and an event has $m$ favourable outcomes, then
 
 \[
 P(A)=\frac{m}{N}.
@@ -254,14 +254,14 @@ By complement counting, the required probability is
 =\frac{2^{1013}$2^{1013}-1$}{2^{2026}-1}.
 \]
 
-This is the counting structure used in the official GATE DA 2026 Q19. See the official-paper mapping in [the PYQ index]$../../questions/01-probability-statistics/README.md$.
+This is the counting structure used in the official GATE DA 2026 Q19. See the official-paper mapping in [the PYQ index](../../questions/01-probability-statistics/README.md).
 
 ## 8. Involutions as a permutation-counting application
 
-A permutation (f) is an **involution** if applying it twice returns every element to itself:
+A permutation $f$ is an **involution** if applying it twice returns every element to itself:
 
 \[
-f(f$x$)=x.
+f(f(x))=x.
 \]
 
 Every cycle in an involution has length 1 (a fixed point) or 2 (a transposition). For a set of four elements, count possible decompositions:
@@ -305,7 +305,7 @@ This is the structure tested by official GATE DA 2026 Q33 (a NAT question).
 - Adding overlapping cases without subtracting intersections.
 - Using $2^n$ for non-empty subsets; the non-empty count is $2^n-1$.
 - Assuming all integer solutions are equally likely without an explicit uniform-selection condition.
-- Applying ($n-1$!) when seats are labelled or rotations are distinguishable.
+- Applying $(n-1)!$ when seats are labelled or rotations are distinguishable.
 
 ## 11. Self-check (original practice, not PYQs)
 
