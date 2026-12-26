@@ -49,7 +49,7 @@ If the cases overlap, simply adding double-counts their intersection. Use inclus
 For integer $n\geq1$,
 
 \[
-n!=n$n-1$$n-2$\cdots2\cdot1,\qquad 0!=1.
+\\[n!=n(n-1)(n-2)\\cdots2\\cdot1,\\qquad 0!=1.\\]
 \]
 
 The convention $0!=1$ makes formulas such as ${n\choose0}=1$ work. Factorials count the linear arrangements of $n$ distinct objects: there are $n$ choices for the first position, $n-1$ for the second, and so on.
