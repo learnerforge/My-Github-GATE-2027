@@ -368,3 +368,12 @@ This is the structure tested by official GATE DA 2026 Q33 (a NAT question).
 - Official GATE 2026 DA answer key: https://gate2027.iitm.ac.in/static/doc/download/2026/Keys/DA_Keys.pdf
 
 Only official paper references are labelled PYQs. The self-check set above is newly authored practice.
+
+
+## 14. Visual workflow and interactive assessment
+
+Use the [counting decision workflow](../../diagrams/01-counting-decision-workflow.md) before choosing a formula. It separates sequential choices, disjoint/overlapping cases, ordered arrangements, selections and stars-and-bars models, then prompts an explicit equal-likelihood check before converting counts to probabilities.
+
+Open the [counting self-assessment](../../interactive/counting-self-assessment.html) for five original questions with immediate explanations. The page includes a static answer key in a `noscript` section, so the key remains available when JavaScript is disabled. These exercises are original practice, not PYQs.
+
+Record real timed attempts, error codes and due dates in [the counting revision log](../../syllabus-and-status/COUNTING-REVISION-LOG.md). Do not mark learner assessment complete until an actual attempt is entered.
