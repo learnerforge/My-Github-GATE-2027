@@ -1,6 +1,6 @@
 # Counting — revision and error log
 
-**Topic:** Probability and Statistics → Counting, permutations and combinations  
+**Topic:** Probability and Statistics → Counting, permutations and combinations
 **Study-plan date:** 28 December 2026
 
 ## Repository-side status
