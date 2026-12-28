@@ -1,2 +1,2 @@
 day,date,section,topic,status,minutes,attempted,correct,accuracy_percent,confidence_1_to_5,notes_link,pyq_link,revision_due
-1,2026-12-28,Probability and Statistics,Counting,Notes and official PYQ map ready; timed evaluation pending,,,,,,notes/01-probability-statistics/counting.md,questions/01-probability-statistics/README.md,
+1,2026-12-28,Probability and Statistics,Counting,Notes; original practice; diagram; self-assessment; 2026 official PYQ solutions in PR #9; learner timed attempt pending,,,,,,notes/01-probability-statistics/counting.md,questions/01-probability-statistics/README.md,2026-12-30
