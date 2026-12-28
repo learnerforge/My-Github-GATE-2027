@@ -372,7 +372,7 @@ Only official paper references are labelled PYQs. The self-check set above is ne
 
 ## 14. Visual workflow and interactive assessment
 
-Use the [counting decision workflow](../../diagrams/01-counting-decision-workflow.md) before choosing a formula. It separates sequential choices, disjoint/overlapping cases, ordered arrangements, selections and stars-and-bars models, then prompts an explicit equal-likelihood check before converting counts to probabilities.
+The [involution cycle-structure diagram](../../diagrams/01-counting-decision-workflow.md) visualizes the fixed-point/transposition decomposition used in the official 2026 Q33 solution. The broader formula-selection decision flow and worked practice are already covered in [the counting practice supplement](counting-worked-practice.md).
 
 Open the [counting self-assessment](../../interactive/counting-self-assessment.html) for five original questions with immediate explanations. The page includes a static answer key in a `noscript` section, so the key remains available when JavaScript is disabled. These exercises are original practice, not PYQs.
 
