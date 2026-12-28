@@ -12,16 +12,16 @@
 
 The product of a subset is odd exactly when every selected element is odd. The set from 1 through 2026 contains 1013 odd elements.
 
-- Total non-empty subsets: (2^{2026}-1).
-- Non-empty subsets containing only odd elements: (2^{1013}-1).
+- Total non-empty subsets: \(2^{2026}-1\).
+- Non-empty subsets containing only odd elements: \(2^{1013}-1\).
 - Therefore, by complement counting,
 
-[
-P(	ext{even product})
-=1-rac{2^{1013}-1}{2^{2026}-1}
-=rac{2^{2026}-2^{1013}}{2^{2026}-1}
-=rac{2^{1013}(2^{1013}-1)}{2^{2026}-1}.
-]
+\[
+P(\text{even product})
+=1-\frac{2^{1013}-1}{2^{2026}-1}
+=\frac{2^{2026}-2^{1013}}{2^{2026}-1}
+=\frac{2^{1013}(2^{1013}-1)}{2^{2026}-1}.
+\]
 
 This is option C. The denominator excludes the empty subset because the question samples a non-empty subset.
 
@@ -35,21 +35,21 @@ The equation has four variables and right-hand side 20.
 
 For non-negative solutions, stars and bars gives
 
-[
-N_{geq0}={20+4-1choose4-1}={23choose3}.
-]
+\[
+N_{\geq0}={20+4-1\choose4-1}={23\choose3}.
+\]
 
-For strictly positive solutions, set (m_i=n_i-1). Then each (m_igeq0) and (m_1+m_2+m_3+m_4=16). Thus
+For strictly positive solutions, set \(m_i=n_i-1\). Then each \(m_i\geq0\) and \(m_1+m_2+m_3+m_4=16\). Thus
 
-[
-N_{>0}={16+4-1choose4-1}={19choose3}.
-]
+\[
+N_{>0}={16+4-1\choose4-1}={19\choose3}.
+\]
 
 Under the question's random-solution interpretation, the required fraction is
 
-[
-rac{N_{>0}}{N_{geq0}}=rac{{19choose3}}{{23choose3}},
-]
+\[
+\frac{N_{>0}}{N_{\geq0}}=\frac{{19\choose3}}{{23\choose3}},
+\]
 
 which is option A. The distinction between non-negative and positive variables is the central step.
 
@@ -59,17 +59,17 @@ which is option A. The distinction between non-negative and positive variables i
 **Official final key:** https://gate2026.iitg.ac.in/doc/download/2026/Keys/DA_Keys.pdf#page=1  
 **Accepted answer:** 10
 
-A bijection (f) satisfying (f(f(x))=x) decomposes only into fixed points (1-cycles) and swaps (2-cycles). On four labelled elements:
+A bijection \(f\) satisfying \(f(f(x))=x\) decomposes only into fixed points (1-cycles) and swaps (2-cycles). On four labelled elements:
 
 - Zero swaps: all four fixed — 1 map.
-- One swap: choose the pair — ({4choose2}=6) maps.
-- Two disjoint swaps: partition four elements into two unordered pairs — (4!/(2^2 2!)=3) maps.
+- One swap: choose the pair — \({4\choose2}=6\) maps.
+- Two disjoint swaps: partition four elements into two unordered pairs — \(4!/(2^2 2!)=3\) maps.
 
 Total:
 
-[
+\[
 1+6+3=10.
-]
+\]
 
 This matches the official NAT answer range 10–10.
 
