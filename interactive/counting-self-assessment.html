@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Original GATE DA counting practice with answer explanations and a no-JavaScript fallback.">
+  <title>GATE DA Counting — Self-assessment</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+    body { max-width: 54rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; }
+    fieldset { border: 1px solid #888; border-radius: .5rem; margin: 1rem 0; padding: 1rem; }
+    legend { font-weight: 700; padding: 0 .4rem; }
+    label { display: block; margin: .45rem 0; }
+    button { font: inherit; padding: .5rem .9rem; margin: .5rem .5rem .5rem 0; }
+    :focus-visible { outline: 3px solid #2684ff; outline-offset: 3px; }
+    #result { font-weight: 700; }
+    .explanation { border-inline-start: .25rem solid currentColor; padding: .5rem .8rem; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Counting self-assessment</h1>
+  <p>Five original practice questions. These are not official GATE questions or PYQs. Select one answer per question and use “Check answers”.</p>
+  <form id="quiz">
+    <fieldset data-answer="c" data-explanation="Each of the four PIN positions has 10 choices, including zero. Repetition is allowed, so the product rule gives 10 × 10 × 10 × 10 = 10,000.">
+      <legend>1. How many four-digit PINs can be formed from 0–9 when repetition and a leading zero are allowed?</legend>
+      <label><input type="radio" name="q1" value="a"> 9,000</label>
+      <label><input type="radio" name="q1" value="b"> 5,040</label>
+      <label><input type="radio" name="q1" value="c"> 10,000</label>
+      <label><input type="radio" name="q1" value="d"> 210</label>
+    </fieldset>
+    <fieldset data-answer="b" data-explanation="The first digit has 9 choices (1–9). The next positions have 9, 8 and 7 choices because digits cannot repeat. Thus 9 × 9 × 8 × 7 = 4,536.">
+      <legend>2. How many four-digit positive integers have pairwise distinct digits?</legend>
+      <label><input type="radio" name="q2" value="a"> 5,040</label>
+      <label><input type="radio" name="q2" value="b"> 4,536</label>
+      <label><input type="radio" name="q2" value="c"> 10,000</label>
+      <label><input type="radio" name="q2" value="d"> 3,024</label>
+    </fieldset>
+    <fieldset data-answer="a" data-explanation="Committee members have no assigned order or roles. Choose 3 of 9: C(9,3) = 9×8×7/(3×2×1) = 84.">
+      <legend>3. How many three-person committees can be selected from nine people?</legend>
+      <label><input type="radio" name="q3" value="a"> 84</label>
+      <label><input type="radio" name="q3" value="b"> 504</label>
+      <label><input type="radio" name="q3" value="c"> 72</label>
+      <label><input type="radio" name="q3" value="d"> 27</label>
+    </fieldset>
+    <fieldset data-answer="d" data-explanation="BANANA has 6 letters: A occurs 3 times, N occurs 2 times and B occurs once. The distinct arrangements are 6!/(3!2!) = 60.">
+      <legend>4. How many distinct arrangements of the letters in BANANA are possible?</legend>
+      <label><input type="radio" name="q4" value="a"> 720</label>
+      <label><input type="radio" name="q4" value="b"> 120</label>
+      <label><input type="radio" name="q4" value="c"> 30</label>
+      <label><input type="radio" name="q4" value="d"> 60</label>
+    </fieldset>
+    <fieldset data-answer="c" data-explanation="For x1+x2+x3+x4=12 with every variable non-negative, stars and bars gives C(12+4−1,4−1)=C(15,3)=455.">
+      <legend>5. How many non-negative integer solutions satisfy x₁+x₂+x₃+x₄=12?</legend>
+      <label><input type="radio" name="q5" value="a"> 165</label>
+      <label><input type="radio" name="q5" value="b"> 560</label>
+      <label><input type="radio" name="q5" value="c"> 455</label>
+      <label><input type="radio" name="q5" value="d"> 364</label>
+    </fieldset>
+    <button type="button" id="check">Check answers</button>
+    <button type="reset" id="reset">Reset</button>
+  </form>
+  <p id="result" role="status" aria-live="polite"></p>
+  <section id="explanations" aria-label="Answer explanations"></section>
+
+  <noscript>
+    <h2>Static answer key (JavaScript disabled)</h2>
+    <ol>
+      <li><strong>C — 10,000.</strong> Four independent positions, each with 10 choices.</li>
+      <li><strong>B — 4,536.</strong> 9 × 9 × 8 × 7; the first digit is non-zero.</li>
+      <li><strong>A — 84.</strong> C(9,3); committee order is irrelevant.</li>
+      <li><strong>D — 60.</strong> 6!/(3!2!) for repeated A and N.</li>
+      <li><strong>C — 455.</strong> C(15,3) by non-negative stars and bars.</li>
+    </ol>
+  </noscript>
+</main>
+<script>
+  const form = document.getElementById('quiz');
+  const result = document.getElementById('result');
+  const explanations = document.getElementById('explanations');
+  document.getElementById('check').addEventListener('click', () => {
+    const questions = [...form.querySelectorAll('fieldset')];
+    let score = 0;
+    explanations.replaceChildren();
+    questions.forEach((question, index) => {
+      const selected = question.querySelector('input:checked');
+      const correct = selected?.value === question.dataset.answer;
+      if (correct) score += 1;
+      const paragraph = document.createElement('p');
+      paragraph.className = 'explanation';
+      paragraph.textContent = `Question ${index + 1}: ${correct ? 'Correct.' : 'Not correct.'} ${question.dataset.explanation}`;
+      explanations.appendChild(paragraph);
+    });
+    result.textContent = `Score: ${score} / ${questions.length}`;
+  });
+  document.getElementById('reset').addEventListener('click', () => {
+    result.textContent = '';
+    explanations.replaceChildren();
+  });
+</script>
+</body>
+</html>
