@@ -1,8 +1,10 @@
 # Probability and Statistics — GATE DA
+
 Official scope: counting; probability axioms/events; independence and mutual exclusivity; joint/marginal/conditional probability; Bayes; conditional expectation/variance; descriptive statistics; random variables and PMFs/PDFs; named distributions; CDF/conditional PDF; CLT; confidence intervals and hypothesis tests.
 
 ## Topic index
-- [Counting](counting.md)
+- [Counting](counting.md) — core concepts and formula reference
+- [Counting worked practice and decision method](counting-worked-practice.md) — decision flowchart, derivation reminders, timed original practice and worked solutions
 - [Probability axioms and events](probability-axioms.md)
 - [Conditional probability and Bayes](conditional-probability-bayes.md)
 - [Random variables and expectation](random-variables.md)
