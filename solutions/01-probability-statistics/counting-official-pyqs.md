@@ -6,8 +6,8 @@
 
 ### Q19 — non-empty subsets and parity (1 mark, MCQ)
 
-**Official paper:** https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf#page=13  
-**Official final key:** https://gate2026.iitg.ac.in/doc/download/2026/Keys/DA_Keys.pdf#page=1  
+- **Official paper:** https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf#page=13  
+- **Official final key:** https://gate2026.iitg.ac.in/doc/download/2026/Keys/DA_Keys.pdf#page=1  
 **Key:** C
 
 The product of a subset is odd exactly when every selected element is odd. The set from 1 through 2026 contains 1013 odd elements.
@@ -27,8 +27,8 @@ This is option C. The denominator excludes the empty subset because the question
 
 ### Q20 — non-negative and positive integer solutions (1 mark, MCQ)
 
-**Official paper:** https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf#page=13  
-**Official final key:** https://gate2026.iitg.ac.in/doc/download/2026/Keys/DA_Keys.pdf#page=1  
+- **Official paper:** https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf#page=13  
+- **Official final key:** https://gate2026.iitg.ac.in/doc/download/2026/Keys/DA_Keys.pdf#page=1  
 **Key:** A
 
 The equation has four variables and right-hand side 20.
@@ -55,8 +55,8 @@ which is option A. The distinction between non-negative and positive variables i
 
 ### Q33 — involutive bijections (1 mark, NAT)
 
-**Official paper:** https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf#page=21  
-**Official final key:** https://gate2026.iitg.ac.in/doc/download/2026/Keys/DA_Keys.pdf#page=1  
+- **Official paper:** https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf#page=21  
+- **Official final key:** https://gate2026.iitg.ac.in/doc/download/2026/Keys/DA_Keys.pdf#page=1  
 **Accepted answer:** 10
 
 A bijection \(f\) satisfying \(f(f(x))=x\) decomposes only into fixed points (1-cycles) and swaps (2-cycles). On four labelled elements:
