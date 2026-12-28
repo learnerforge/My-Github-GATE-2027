@@ -1,8 +1,11 @@
 # Probability and Statistics — GATE DA
+
 Official scope: counting; probability axioms/events; independence and mutual exclusivity; joint/marginal/conditional probability; Bayes; conditional expectation/variance; descriptive statistics; random variables and PMFs/PDFs; named distributions; CDF/conditional PDF; CLT; confidence intervals and hypothesis tests.
 
 ## Topic index
-- [Counting](counting.md)
+- [Counting — simplified core notes](counting.md)
+- [Counting — worked practice](counting-worked-practice.md)
+- [Counting — official GATE DA PYQ solutions](../../solutions/01-probability-statistics/counting-official-pyqs.md)
 - [Probability axioms and events](probability-axioms.md)
 - [Conditional probability and Bayes](conditional-probability-bayes.md)
 - [Random variables and expectation](random-variables.md)
@@ -10,7 +13,7 @@ Official scope: counting; probability axioms/events; independence and mutual exc
 - [Descriptive statistics and inference](statistics-and-tests.md)
 
 ## Learning loop
-Understand definition → derive/use formula → solve worked example → answer self-check → solve mapped PYQs → log error → spaced revision.
+Understand the concept → reproduce the formula → solve one worked example → attempt original practice without hints → solve official PYQs → record errors → revisit after 2 and 7 days.
 
 ## Concept map
 ```mermaid
