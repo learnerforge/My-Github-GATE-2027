@@ -83,7 +83,7 @@ For \(n=4\), this is \(1+6+3=10\).
 
 **Suggested time:** 12 minutes. These are original practice questions, not official PYQs. Attempt before reading the solutions.
 
-1. A 6-character access code uses uppercase English letters followed by two digits, with repetition allowed. How many codes are possible if the first letter cannot be A?
+1. An eight-character access code uses six uppercase English letters followed by two digits, with repetition allowed. How many codes are possible if the first letter cannot be A?
 2. From 9 distinct students, choose a 3-person committee and then appoint one of the selected students as chair. How many outcomes are possible?
 3. Find the number of positive integer solutions of \(a+b+c+d=15\).
 4. How many distinct arrangements can be formed from the letters of MISSISSIPPI?
