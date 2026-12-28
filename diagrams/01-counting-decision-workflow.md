@@ -1,46 +1,46 @@
-# Counting decision workflow
+# Involution structure for counting
 
-Use this workflow before selecting a formula. The branches encode the assumptions that distinguish permutations, combinations, repetition and stars-and-bars.
+This diagram visualizes the cycle decomposition used in official GATE DA 2026 Session 8 Q33. It complements the general formula-selection flow in the counting practice supplement.
 
 ```mermaid
 flowchart TD
-    A([Read the counting task]) --> B{Are outcomes built in stages?}
-    B -->|Yes| C{Are cases mutually exclusive?}
-    C -->|Yes| D[Add case counts]
-    C -->|No| E[Use inclusion–exclusion]
-    B -->|No| F{Are selected objects arranged in positions?}
-    F -->|Yes| G{Can an object repeat?}
-    G -->|Yes| H[Product rule: n^r when each position has n choices]
-    G -->|No| I[Permutation: n! / (n-r)!]
-    F -->|No| J{Are identical units distributed among labelled groups?}
-    J -->|Yes| K{Are all group counts positive?}
-    K -->|Yes| L[Stars and bars: C(n-1, k-1)]
-    K -->|No| M[Stars and bars: C(n+k-1, k-1)]
-    J -->|No| N[Combination: C(n, r)]
-    D --> O([Check restrictions and edge cases])
-    E --> O
-    H --> O
-    I --> O
-    L --> O
-    M --> O
-    N --> O
-    O --> P{Probability from counts?}
-    P -->|Yes| Q[Verify all outcomes are equally likely]
-    P -->|No| R([State final count])
-    Q --> R
+    A([Permutation f on a finite labelled set]) --> B{Does f composed with itself equal identity?}
+    B -->|No| C[Not an involution]
+    B -->|Yes| D[Every cycle length divides 2]
+    D --> E[Only fixed points and pairwise swaps]
+    E --> F{Choose j disjoint swaps}
+    F --> G[Choose 2j elements: C(n, 2j)]
+    G --> H[Pair them: (2j)! / (2^j j!)]
+    H --> I[Remaining n - 2j elements are fixed]
+    I --> J[Count for this j: n! / ((n-2j)! 2^j j!)]
+    J --> K[Sum over j = 0 to floor(n/2)]
+    K --> L([Total involutions])
 ```
 
-## Reading the branches
+## Why only 1-cycles and 2-cycles?
 
-- **Stages:** multiply conditional choice counts; do not multiply fixed counts when later choices depend on earlier choices.
-- **Cases:** add only disjoint cases. If cases overlap, subtract intersections with inclusion–exclusion.
-- **Positions:** order matters, so use a permutation model. Repetition changes the number of choices per position.
-- **Groups:** stars and bars applies to identical units and labelled groups; distinguish zero-allowed from strictly-positive solutions.
-- **Probability:** a ratio of counts is valid only for equally likely elementary outcomes.
+If (f(f(x))=x), then every element returns to itself after at most two applications. A cycle of length three or more cannot satisfy this condition. Thus each element is either fixed or belongs to exactly one swap.
 
-## Edge-case reminders
+## Counting exactly (j) swaps
 
-- A PIN may begin with zero; a positive integer cannot.
-- A non-empty subset count is (2^n-1), not (2^n).
-- For positive solutions, first check (n\geq k); otherwise the count is zero.
-- A circular arrangement formula assumes rotations are equivalent and reflections are distinct.
+For (n) labelled elements:
+
+1. Choose the (2j) elements that will be swapped: (inom{n}{2j}).
+2. Pair those elements into (j) unordered pairs: ((2j)!/(2^j j!)). Division by (2^j) removes the order within each pair; division by (j!) removes the order of the pairs.
+3. Every remaining element is fixed.
+
+Therefore,
+
+[
+a_{n,j}=inom{n}{2j}rac{(2j)!}{2^j j!}
+=rac{n!}{(n-2j)!2^j j!}.
+]
+
+Summing all possible values of (j),
+
+[
+I_n=sum_{j=0}^{lfloor n/2floor}
+rac{n!}{(n-2j)!2^j j!}.
+]
+
+For four elements, the cases (j=0,1,2) contribute (1,6,3), respectively, so (I_4=10), matching the accepted NAT value for the mapped official question. The official key cross-check is documented in PR #9 and the worked-solution file.
