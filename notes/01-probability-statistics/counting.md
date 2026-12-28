@@ -372,7 +372,7 @@ Only official paper references are labelled PYQs. The self-check set above is ne
 
 ## 14. Visual workflow and interactive assessment
 
-The [involution cycle-structure diagram](../../diagrams/01-counting-decision-workflow.md) visualizes the fixed-point/transposition decomposition used in the official 2026 Q33 solution. The broader formula-selection decision flow and worked practice are already covered in [the counting practice supplement](counting-worked-practice.md).
+The [involution cycle-structure diagram](../../diagrams/01-counting-decision-workflow.md) visualizes the fixed-point/transposition decomposition used in the official 2026 Q33 solution. The broader formula-selection decision flow and worked practice are already covered in [the counting practice supplement proposed in PR #8](https://github.com/learnerforge/My-Github-GATE-2027/blob/docs/counting-practice-deep-dive/notes/01-probability-statistics/counting-worked-practice.md).
 
 Open the [counting self-assessment](../../interactive/counting-self-assessment.html) for five original questions with immediate explanations. The page includes a static answer key in a `noscript` section, so the key remains available when JavaScript is disabled. These exercises are original practice, not PYQs.
 
