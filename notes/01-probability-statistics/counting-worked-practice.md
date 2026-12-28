@@ -6,7 +6,7 @@ This supplement extends [the core counting notes](counting.md). It is a learning
 
 Use this sequence before selecting a formula:
 
-\`\`\`mermaid
+~~~mermaid
 flowchart TD
  A[Describe one outcome precisely] --> B{Are positions or roles distinguishable?}
  B -->|Yes| C[Ordered counting]
@@ -25,7 +25,7 @@ flowchart TD
  G --> N
  L --> N
  M --> N
-\`\`\`
+~~~
 
 Audit the result:
 1. **Domain:** are the objects distinct, identical, labelled, or unlabelled?
