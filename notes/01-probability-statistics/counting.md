@@ -1,6 +1,6 @@
 # Counting — simplified GATE DA notes
 
-**Syllabus area:** Probability and Statistics → Counting, permutations and combinations  
+**Syllabus area:** Probability and Statistics → Counting, permutations and combinations
 **Goal:** identify what one outcome means, choose the correct counting model, apply restrictions, and justify any probability ratio.
 
 ## 1. The five questions to ask first
