@@ -1,2 +1,3 @@
 day,date,section,topic,status,minutes,attempted,correct,accuracy_percent,confidence_1_to_5,notes_link,pyq_link,revision_due
 1,2026-12-28,Probability and Statistics,Counting,Core notes simplified; official 2026 PYQs mapped; learner timed evaluation pending,,,,,,notes/01-probability-statistics/counting.md,questions/01-probability-statistics/README.md,
+3,2026-12-30,Probability and Statistics,Conditional joint and marginal probability,Study materials prepared; learner timed evaluation pending,,,,,,notes/01-probability-statistics/conditional-joint-marginal-probability.md,questions/01-probability-statistics/README.md,2027-01-01
