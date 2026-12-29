@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GATE DA — Conditional, Joint and Marginal Probability Self-Assessment</title>
+<style>
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.55; }
+body { max-width: 850px; margin: 0 auto; padding: 1.25rem; }
+fieldset { margin: 1rem 0; padding: 1rem; border: 1px solid #888; border-radius: .5rem; }
+legend { font-weight: 700; padding: 0 .35rem; }
+label { display: block; margin: .45rem 0; }
+button { padding: .65rem 1rem; margin: .5rem .5rem .5rem 0; cursor: pointer; }
+.feedback { margin-top: .65rem; padding: .6rem; border-left: .25rem solid currentColor; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+small { display: block; opacity: .85; }
+</style>
+</head>
+<body>
+<main>
+<h1>Conditional, joint and marginal probability</h1>
+<p>Five original self-assessment questions. These are practice questions, not official GATE PYQs. Choose one answer per question, then submit to see explanations.</p>
+<form id="quiz">
+<fieldset data-q="0">
+<legend>1. A joint table has P(X=1,Y=1)=0.40 and P(Y=1)=0.60. What is P(X=1 | Y=1)?</legend>
+<label><input type="radio" name="q0" value="0"> 0.40</label>
+<label><input type="radio" name="q0" value="1"> 2/3</label>
+<label><input type="radio" name="q0" value="2"> 0.60</label>
+<label><input type="radio" name="q0" value="3"> 3/2</label>
+<div class="feedback" id="f0" aria-live="polite"></div>
+</fieldset>
+<fieldset data-q="1">
+<legend>2. Disease prevalence is 0.30, sensitivity is 0.80 and false-positive rate is 0.10. Find P(Disease | Positive).</legend>
+<label><input type="radio" name="q1" value="0"> 0.24</label>
+<label><input type="radio" name="q1" value="1"> 0.70</label>
+<label><input type="radio" name="q1" value="2"> 24/31 ≈ 0.7742</label>
+<label><input type="radio" name="q1" value="3"> 0.80</label>
+<div class="feedback" id="f1" aria-live="polite"></div>
+</fieldset>
+<fieldset data-q="2">
+<legend>3. If f(x,y)=2 on 0&lt;y&lt;x&lt;1, what is f(Y=y | X=x)?</legend>
+<label><input type="radio" name="q2" value="0"> 2</label>
+<label><input type="radio" name="q2" value="1"> 1/x on 0&lt;y&lt;x</label>
+<label><input type="radio" name="q2" value="2"> 1/(1−y) on 0&lt;x&lt;1</label>
+<label><input type="radio" name="q2" value="3"> x/2</label>
+<div class="feedback" id="f2" aria-live="polite"></div>
+</fieldset>
+<fieldset data-q="3">
+<legend>4. Given P(A)=0.5, P(B)=0.4 and P(A∩B)=0.2, which statement is correct?</legend>
+<label><input type="radio" name="q3" value="0"> A and B are mutually exclusive</label>
+<label><input type="radio" name="q3" value="1"> A and B are independent, but not mutually exclusive</label>
+<label><input type="radio" name="q3" value="2"> A and B are neither independent nor mutually exclusive</label>
+<label><input type="radio" name="q3" value="3"> A and B are identical events</label>
+<div class="feedback" id="f3" aria-live="polite"></div>
+</fieldset>
+<fieldset data-q="4">
+<legend>5. P(A)=0.6, P(B|A)=0.5 and P(C|A∩B)=0.2. Find P(A∩B∩C).</legend>
+<label><input type="radio" name="q4" value="0"> 0.06</label>
+<label><input type="radio" name="q4" value="1"> 0.13</label>
+<label><input type="radio" name="q4" value="2"> 0.60</label>
+<label><input type="radio" name="q4" value="3"> 0.20</label>
+<div class="feedback" id="f4" aria-live="polite"></div>
+</fieldset>
+<button type="submit">Check answers</button>
+<button type="reset">Reset assessment</button>
+<p id="result" role="status" aria-live="polite"></p>
+</form>
+<noscript><p>JavaScript is disabled. Use the static answer key below; the questions remain available above.</p></noscript>
+<details>
+<summary>Accessible static answer key and explanations (works without JavaScript)</summary>
+<ol>
+<li><strong>2/3.</strong> Conditional probability is joint divided by the conditioning marginal: 0.40/0.60=2/3.</li>
+<li><strong>24/31 ≈ 0.7742.</strong> P(Disease and +)=0.8×0.3=0.24; P(+)=0.24+(0.1×0.7)=0.31; divide 0.24 by 0.31.</li>
+<li><strong>1/x on 0&lt;y&lt;x.</strong> f_X(x)=∫₀ˣ2dy=2x, so f(y|x)=2/(2x)=1/x. Its integral from 0 to x is 1.</li>
+<li><strong>Independent, not mutually exclusive.</strong> P(A)P(B)=0.5×0.4=0.2=P(A∩B), but the intersection is positive.</li>
+<li><strong>0.06.</strong> Chain rule: 0.6×0.5×0.2=0.06. No independence assumption is needed because the conditional terms are supplied.</li>
+</ol>
+</details>
+</main>
+<script>
+const explanations = [
+"Correct: P(X=1|Y=1)=P(X=1,Y=1)/P(Y=1)=0.40/0.60=2/3.",
+"Correct: P(D|+)=0.8×0.3 / [(0.8×0.3)+(0.1×0.7)] = 0.24/0.31 = 24/31 ≈ 0.7742.",
+"Correct: f_X(x)=∫₀ˣ2dy=2x, so f(y|x)=2/(2x)=1/x on the triangular support. It integrates to 1.",
+"Correct: 0.5×0.4=0.2=P(A∩B), so independent. Since the intersection is positive, they are not mutually exclusive.",
+"Correct: the chain rule gives P(A)P(B|A)P(C|A∩B)=0.6×0.5×0.2=0.06."
+];
+const answers = [1,2,1,1,0];
+const form = document.getElementById("quiz");
+form.addEventListener("submit", event => {
+  event.preventDefault();
+  let score = 0;
+  answers.forEach((answer, index) => {
+    const chosen = form.querySelector('input[name="q' + index + '"]:checked');
+    const feedback = document.getElementById("f" + index);
+    if (chosen && Number(chosen.value) === answer) {
+      score += 1;
+      feedback.textContent = "Correct. " + explanations[index];
+    } else {
+      feedback.textContent = (chosen ? "Incorrect. " : "Not answered. ") + explanations[index];
+    }
+  });
+  document.getElementById("result").textContent = "Score: " + score + " / " + answers.length + ". Review each explanation and retry missed concepts.";
+});
+form.addEventListener("reset", () => {
+  answers.forEach((_, index) => { document.getElementById("f" + index).textContent = ""; });
+  document.getElementById("result").textContent = "";
+});
+</script>
+</body>
+</html>
