@@ -1,7 +1,7 @@
 # Conditional, joint and marginal probability — GATE DA notes
 
-**Syllabus:** Section 1 — Probability and Statistics  
-**Plan:** Day 3, 30 December 2026  
+**Syllabus:** Section 1 — Probability and Statistics
+**Plan:** Day 3, 30 December 2026
 **Scope:** joint distributions, marginalisation, conditional probability, conditional PMF/PDF, product/chain rules and total probability. Bayes' theorem is used where it naturally reverses conditioning; its broader treatment follows on Day 4.
 
 ## 1. Start with the event structure
