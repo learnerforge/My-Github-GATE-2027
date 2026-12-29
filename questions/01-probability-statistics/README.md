@@ -50,3 +50,28 @@ Answer key: 1) 1.1 and 0.49. 2) 3 and 2.25. 3) 0.018/(0.018+0.0392)=0.314685... 
 - 2026 paper and key: IIT Guwahati official domain, links embedded in the verified rows above.
 - 2025 paper and key: IIT Roorkee official domain, links above.
 - Audit date: 2026-12-28. Only the 2026 counting rows are marked fully verified in this update.
+
+## Probability axioms, sample spaces and events — official GATE DA PYQs
+
+Only the following mappings were included after checking the official master question paper and its organising-institute answer key. The question statements are not reproduced here; use the linked master paper for exact wording and options.
+
+| Year | Paper/session | Question | Marks | Type | Chapter mapping | Official master paper | Official answer key |
+|---:|---|---:|---:|---|---|---|---|
+| 2024 | DA, Session 1 | Q12 | 1 | MCQ | Event intersection; impossibility of simultaneous majority-heads and majority-tails in three tosses | [IISc master paper, p. 9](https://gate2024.iisc.ac.in/wp-content/uploads/2024/DA24S1.pdf#page=9) | [Official final key, p. 1](https://gate2025.iitr.ac.in/doc/download/2024/DAFinalAnswerKey.pdf#page=1) |
+| 2025 | DA, Session 5 | Q45 | 2 | MCQ | Complement rule; “at least one” event via “none” complement | [IIT Roorkee master paper, p. 24](https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf#page=24) | [Official final key, p. 2](https://gate2025.iitr.ac.in/doc/2025/2025_Key/DA_Keys.pdf#page=2) |
+
+### Verification notes
+
+- 2024 Q12 appears on the official IISc master paper page 9. The official final key identifies Q12 as Session 1, DA, MCQ, 1 mark.
+- 2025 Q45 appears on the official IIT Roorkee master paper page 24. The official final key row identifies Q45 as Session 5, DA, MCQ, 2 marks; key C.
+- These are actual master-paper entries, not the GATE 2024 sample question paper.
+- The official question paper is the source of the question identifier and content; the official final key is the source of session, type, marks and key.
+- Worked reasoning is in [probability-axioms-events-official-pyqs.md](../../solutions/01-probability-statistics/probability-axioms-events-official-pyqs.md).
+
+## Source provenance — 29 December 2026 audit
+
+- GATE 2027 scope: IIT Madras, [official DA syllabus PDF](https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/DA_GATE2027_Syllabus.pdf), Section 1; [official syllabus landing page](https://gate2027.iitm.ac.in/exam_papers_and_syllabus).
+- 2024 paper: IISc Bengaluru official domain, master paper `DA24S1.pdf`; final key archived under the official GATE 2025 domain.
+- 2025 paper and final key: IIT Roorkee official domain.
+- Audit date: 2026-12-29.
+- No 2026 question is added for this specific subtopic in this change; no candidate-console ordering is inferred.
