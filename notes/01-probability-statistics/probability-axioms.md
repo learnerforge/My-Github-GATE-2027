@@ -1,7 +1,7 @@
 # Probability axioms, sample spaces and events — GATE DA
 
-**Plan slot:** Day 2 — 29 December 2026  
-**Official syllabus:** Section 1, Probability and Statistics — probability axioms, sample space and events.  
+**Plan slot:** Day 2 — 29 December 2026
+**Official syllabus:** Section 1, Probability and Statistics — probability axioms, sample space and events.
 **Scope:** Probability models and event algebra. Conditional probability and Bayes' theorem remain separate topics.
 
 ## 1. Random experiment and sample space
