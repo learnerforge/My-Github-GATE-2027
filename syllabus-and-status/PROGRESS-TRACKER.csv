@@ -1,2 +1,2 @@
 day,date,section,topic,status,minutes,attempted,correct,accuracy_percent,confidence_1_to_5,notes_link,pyq_link,revision_due
-
+3,2026-12-30,Probability and Statistics,"Conditional, joint and marginal probability",materials_ready,,,,,,notes/01-probability-statistics/conditional-probability-bayes.md,questions/01-probability-statistics/README.md,2027-01-01
