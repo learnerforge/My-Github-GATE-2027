@@ -1,6 +1,6 @@
 # Conditional, joint and marginal probability — official GATE DA PYQ solutions
 
-**Audit date:** 30 December 2026  
+**Audit date:** 30 December 2026
 **Scope:** Two official DA questions verified directly against the organising institutes' master papers and final answer keys. This file gives original reasoning, not reproduced question statements. Consult the linked official paper for the exact wording and figures.
 
 ## 1. GATE 2024 DA — Session 1, Q64
