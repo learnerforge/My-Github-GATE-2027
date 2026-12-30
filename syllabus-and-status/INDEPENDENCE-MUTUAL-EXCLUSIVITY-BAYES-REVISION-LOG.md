@@ -1,7 +1,7 @@
 # Independence, mutual exclusivity and Bayes — revision log
 
-**Planned study date:** 31 December 2026 (Day 4).  
-**Scope:** GATE DA Probability and Statistics.  
+**Planned study date:** 31 December 2026 (Day 4).
+**Scope:** GATE DA Probability and Statistics.
 **Materials status:** prepared in separate solution and learning-aid pull requests; learner mastery is not yet established.
 
 | Checkpoint | Due | Evidence to record | Status |
