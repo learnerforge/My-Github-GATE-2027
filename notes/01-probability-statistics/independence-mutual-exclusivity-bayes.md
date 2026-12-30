@@ -1,8 +1,8 @@
 # Independent events, mutual exclusivity and Bayes' theorem — GATE DA
 
-**Plan slot:** Day 4 — 31 December 2026  
-**Official syllabus:** Section 1, Probability and Statistics — independent and mutually exclusive events; marginal, conditional and joint probability; Bayes theorem.  
-**Prerequisite:** [Conditional, joint and marginal probability](conditional-joint-marginal-probability.md).  
+**Plan slot:** Day 4 — 31 December 2026
+**Official syllabus:** Section 1, Probability and Statistics — independent and mutually exclusive events; marginal, conditional and joint probability; Bayes theorem.
+**Prerequisite:** [Conditional, joint and marginal probability](conditional-joint-marginal-probability.md).
 **Companion:** [Worked official PYQs and original practice](../../solutions/01-probability-statistics/independence-mutual-exclusivity-bayes-worked-solutions.md).
 
 ## 1. Two event relations that must not be confused
