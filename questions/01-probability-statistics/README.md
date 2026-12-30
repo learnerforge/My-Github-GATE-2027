@@ -75,3 +75,20 @@ Only the following mappings were included after checking the official master que
 - 2025 paper and final key: IIT Roorkee official domain.
 - Audit date: 2026-12-29.
 - No 2026 question is added for this specific subtopic in this change; no candidate-console ordering is inferred.
+
+## Conditional, joint and marginal probability — official GATE DA PYQs
+
+Only the two entries below are added in this audit. Each question number was located in the official DA master paper and its session, type and marks were checked in the corresponding official final answer key.
+
+| Year | Paper/session | Q. no. | Marks | Type | Chapter mapping | Official master paper | Official final answer key |
+|---:|---|---:|---:|---|---|---|---|
+| 2024 | DA, Session 1 | Q64 | 2 | NAT | Joint probability from a Bayesian network: multiply conditional factors to obtain a joint assignment probability | [IISc master paper, p. 41](https://gate2024.iisc.ac.in/wp-content/uploads/2024/DA24S1.pdf#page=41) | [Official final key, p. 2](https://gate2026.iitg.ac.in/doc/download/2024/DAFinalAnswerKey.pdf#page=2): 0.125 |
+| 2026 | DA, Session 8 | Q57 | 2 | NAT | Total probability and Bayes' theorem: posterior disease probability given a positive test | [IIT Guwahati master paper, p. 37](https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf#page=37) | [Official final key, p. 2](https://gate2026.iitg.ac.in/doc/download/2026/Keys/DA_Keys.pdf#page=2): 0.76–0.78 |
+
+### Verification notes — 30 December 2026
+
+- 2024 Q64 is present on the official IISc DA master paper, printed page 41. The official GATE 2024 final key lists Q64 as Session 1, DA, NAT, 2 marks, accepted value 0.125.
+- 2026 Q57 is present on the official IIT Guwahati DA master paper, printed page 37. The official GATE 2026 final key lists Q57 as Session 8, DA, NAT, 2 marks, accepted range 0.76–0.78.
+- The paper is authoritative for question identifier and problem statement; the official final key is authoritative for session, type, marks and accepted range.
+- Worked derivations are in [conditional-joint-marginal-official-pyqs.md](../../solutions/01-probability-statistics/conditional-joint-marginal-official-pyqs.md).
+- No other candidate questions are added without equivalent official-paper and official-key verification.
