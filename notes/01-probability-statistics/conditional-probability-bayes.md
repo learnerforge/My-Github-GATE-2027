@@ -1,8 +1,8 @@
 # Conditional, joint and marginal probability — GATE DA
 
-**Plan slot:** Day 3 — 30 December 2026  
-**Official syllabus:** Section 1, Probability and Statistics — marginal, conditional and joint probability.  
-**Prerequisite:** Probability axioms, sample spaces and events.  
+**Plan slot:** Day 3 — 30 December 2026
+**Official syllabus:** Section 1, Probability and Statistics — marginal, conditional and joint probability.
+**Prerequisite:** Probability axioms, sample spaces and events.
 **Scope boundary:** Bayes' theorem is included as a direct application of conditional probability; independence is treated in the next plan slot.
 
 ## 1. Three probability views
