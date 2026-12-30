@@ -6,7 +6,7 @@
 
 ### 1. GATE 2024 DA, Session 1, Q24 — conditional independence (1-mark MCQ)
 
-**Official paper:** [IISc master paper, page 15](https://gate2024.iisc.ac.in/wp-content/uploads/2024/DA24S1.pdf#page=15)  
+**Official paper:** [IISc master paper, page 15](https://gate2024.iisc.ac.in/wp-content/uploads/2024/DA24S1.pdf#page=15)
 **Official final key:** [IISc final answer key, page 1](https://gate2024.iisc.ac.in/wp-content/uploads/2024/DAFinalAnswerKey.pdf#page=1) — option C.
 
 The joint factorisation supplied in the official question is
@@ -36,7 +36,7 @@ The likelihood P(W|U,V) generally couples U and V. It does not factor into a fun
 
 ### 2. GATE 2025 DA, Session 5, Q31 — Bayes' theorem (1-mark NAT)
 
-**Official paper:** [IIT Roorkee master paper, page 17](https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf#page=17)  
+**Official paper:** [IIT Roorkee master paper, page 17](https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf#page=17)
 **Official final key:** [IIT Roorkee final answer key, page 2](https://gate2025.iitr.ac.in/doc/2025/2025_Key/DA_Keys.pdf#page=2) — 0.25 to 0.25.
 
 Three boxes are selected with priors P(B₁)=1/2, P(B₂)=1/6, P(B₃)=1/3. Their white-ball likelihoods are respectively 1/3, 2/3 and 1/2.
@@ -63,7 +63,7 @@ P(B_2\mid W)=\frac{P(B_2\cap W)}{P(W)}
 
 ### 3. GATE 2025 DA, Session 5, Q35 — Naive Bayes posterior and classification error (1-mark NAT)
 
-**Official paper:** [IIT Roorkee master paper, page 18](https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf#page=18)  
+**Official paper:** [IIT Roorkee master paper, page 18](https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf#page=18)
 **Official final key:** [IIT Roorkee final answer key, page 2](https://gate2025.iitr.ac.in/doc/2025/2025_Key/DA_Keys.pdf#page=2) — 0.39 to 0.41.
 
 Given priors P(y₁)=1/3 and P(y₂)=2/3, and likelihoods P(x|y₁)=3/4 and P(x|y₂)=1/4:
