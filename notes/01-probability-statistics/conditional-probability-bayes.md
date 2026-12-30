@@ -180,7 +180,7 @@ Its integral over y<x<1 is 1. The support restriction is essential.
 
 ## 9. Concept map
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
  J[Joint distribution] --> M[Marginalize: sum or integrate]
  J --> C[Condition: divide by marginal]
@@ -188,7 +188,7 @@ flowchart TD
  C --> B[Bayes theorem]
  T --> B
  B --> P[Posterior probability]
-\`\`\`
+```
 
 ## 10. Original practice — not official PYQs
 
