@@ -1,6 +1,6 @@
 # Random variables, PMFs, expectation and variance — official GATE DA PYQ map
 
-**Audit date:** 31 December 2026  
+**Audit date:** 31 December 2026
 **Syllabus authority:** IIT Madras, GATE 2027 DA, Section 1 — Probability and Statistics. The official syllabus lists random variables, discrete random variables and PMFs; expectation and variance are fundamental operations on these variables.
 
 This file records identifiers and syllabus mapping only. It does not reproduce question statements. Use the official master paper for the exact wording, diagrams and options. Session, question type and marks below are taken from the organising institute's final answer key.
