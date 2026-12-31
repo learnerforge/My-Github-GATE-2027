@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Random variables: expectation and variance self-assessment</title>
+<style>
+  :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+  body { max-width: 54rem; margin: 0 auto; padding: 1.25rem; line-height: 1.55; }
+  fieldset { margin: 1rem 0; padding: 1rem; border: 1px solid currentColor; border-radius: .5rem; }
+  legend { font-weight: 700; padding: 0 .35rem; }
+  label { display: block; margin: .55rem 0; cursor: pointer; }
+  input { margin-right: .5rem; }
+  button { padding: .65rem 1rem; margin: .5rem .5rem .5rem 0; font: inherit; cursor: pointer; }
+  .feedback { min-height: 1.5em; font-weight: 600; }
+  .muted { opacity: .85; }
+  :focus-visible { outline: 3px solid #2878d0; outline-offset: 3px; }
+  details { margin: .5rem 0 1rem; padding: .5rem; border-left: .25rem solid currentColor; }
+  #result { padding: .75rem; border: 1px solid currentColor; border-radius: .4rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Random variables, expectation and variance</h1>
+<p>Five original practice questions. Choose one answer per question, then select <strong>Check answers</strong>. These are not official GATE PYQs.</p>
+<form id="quiz">
+<fieldset data-answer="b" data-explanation="A valid PMF has non-negative values and total mass 1. Here c(1+3+5)=1, so c=1/9.">
+<legend>1. For p(x)=c(2x+1), x in {0,1,2}, what is c?</legend>
+<label><input type="radio" name="q1" value="a">1/6</label>
+<label><input type="radio" name="q1" value="b">1/9</label>
+<label><input type="radio" name="q1" value="c">1/3</label>
+<label><input type="radio" name="q1" value="d">1/12</label>
+<p class="feedback" id="f1" aria-live="polite"></p>
+</fieldset>
+<fieldset data-answer="c" data-explanation="E[X]=7/2 and E[X²]=91/6. Thus Var(X)=91/6−49/4=(182−147)/12=35/12.">
+<legend>2. A fair six-sided die is rolled. What is Var(X)?</legend>
+<label><input type="radio" name="q2" value="a">7/2</label>
+<label><input type="radio" name="q2" value="b">91/6</label>
+<label><input type="radio" name="q2" value="c">35/12</label>
+<label><input type="radio" name="q2" value="d">49/4</label>
+<p class="feedback" id="f2" aria-live="polite"></p>
+</fieldset>
+<fieldset data-answer="d" data-explanation="E[−2X+7]=−2(3)+7=1. Variance scales by the square: (−2)²×5=20.">
+<legend>3. If E[X]=3 and Var(X)=5, find E[−2X+7] and Var(−2X+7).</legend>
+<label><input type="radio" name="q3" value="a">−13 and −10</label>
+<label><input type="radio" name="q3" value="b">1 and −20</label>
+<label><input type="radio" name="q3" value="c">−6 and 10</label>
+<label><input type="radio" name="q3" value="d">1 and 20</label>
+<p class="feedback" id="f3" aria-live="polite"></p>
+</fieldset>
+<fieldset data-answer="a" data-explanation="Var(X+Y)=Var(X)+Var(Y)+2Cov(X,Y)=3+6−2=7. Independence is not assumed because covariance is already given.">
+<legend>4. Var(X)=3, Var(Y)=6 and Cov(X,Y)=−1. What is Var(X+Y)?</legend>
+<label><input type="radio" name="q4" value="a">7</label>
+<label><input type="radio" name="q4" value="b">9</label>
+<label><input type="radio" name="q4" value="c">11</label>
+<label><input type="radio" name="q4" value="d">3</label>
+<p class="feedback" id="f4" aria-live="polite"></p>
+</fieldset>
+<fieldset data-answer="b" data-explanation="By the tower property, E[X]=Σ_y E[X|Y=y]P(Y=y)=1(1/2)+5(1/2)=3.">
+<legend>5. P(Y=0)=P(Y=1)=1/2; the conditional means are 1 and 5. Find E[X].</legend>
+<label><input type="radio" name="q5" value="a">1</label>
+<label><input type="radio" name="q5" value="b">3</label>
+<label><input type="radio" name="q5" value="c">5</label>
+<label><input type="radio" name="q5" value="d">6</label>
+<p class="feedback" id="f5" aria-live="polite"></p>
+</fieldset>
+<button type="submit">Check answers</button>
+<button type="reset">Reset attempt</button>
+</form>
+<p id="result" role="status" aria-live="polite">No score yet.</p>
+<section aria-labelledby="fallback-title">
+<h2 id="fallback-title">Accessible answer and explanation fallback</h2>
+<p class="muted">This static section remains available if JavaScript is disabled or the interactive controls cannot be used.</p>
+<ol>
+<li><strong>1 — B (1/9):</strong> c(1+3+5)=1.</li>
+<li><strong>2 — C (35/12):</strong> E[X²]−E[X]²=91/6−49/4=35/12.</li>
+<li><strong>3 — D (mean 1, variance 20):</strong> apply linearity to the mean and square the scale factor for variance.</li>
+<li><strong>4 — A (7):</strong> 3+6+2(−1)=7.</li>
+<li><strong>5 — B (3):</strong> 1(1/2)+5(1/2)=3.</li>
+</ol>
+</section>
+</main>
+<script>
+(() => {
+  const form = document.getElementById('quiz');
+  const result = document.getElementById('result');
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    let score = 0;
+    [...form.querySelectorAll('fieldset')].forEach((group, index) => {
+      const selected = form.querySelector('input[name="q' + (index + 1) + '"]:checked');
+      const correct = selected && selected.value === group.dataset.answer;
+      if (correct) score += 1;
+      const feedback = document.getElementById('f' + (index + 1));
+      feedback.textContent = (correct ? 'Correct. ' : 'Review. Correct option: ' + group.dataset.answer.toUpperCase() + '. ') + group.dataset.explanation;
+    });
+    result.textContent = 'Score: ' + score + ' / 5. Review each explanation and retry any missed item.';
+  });
+  form.addEventListener('reset', () => {
+    form.querySelectorAll('.feedback').forEach((item) => { item.textContent = ''; });
+    result.textContent = 'No score yet.';
+  });
+})();
+</script>
+</body>
+</html>
