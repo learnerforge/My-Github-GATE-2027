@@ -75,3 +75,24 @@ Only the following mappings were included after checking the official master que
 - 2025 paper and final key: IIT Roorkee official domain.
 - Audit date: 2026-12-29.
 - No 2026 question is added for this specific subtopic in this change; no candidate-console ordering is inferred.
+
+## Random variables, PMFs, expectation and variance — official GATE DA PYQs
+
+The following question identifiers were checked against official master papers. Metadata comes from the official final answer keys; full question statements are not copied into this index.
+
+| Year | Paper/session | Question | Marks | Type | Chapter mapping | Official master paper | Official final key |
+|---:|---|---:|---:|---|---|---|---|
+| 2025 | DA, Session 5 | Q11 | 1 | MCQ | Conditional expectation; law of total expectation | [IIT Roorkee master paper, p. 10](https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf#page=10) | [Final key, p. 1](https://gate2025.iitr.ac.in/doc/2025/2025_Key/DA_Keys.pdf#page=1): C |
+| 2025 | DA, Session 5 | Q20 | 1 | MCQ | Mean, variance and affine transformation | [IIT Roorkee master paper, p. 13](https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf#page=13) | [Final key, p. 1](https://gate2025.iitr.ac.in/doc/2025/2025_Key/DA_Keys.pdf#page=1): A |
+| 2025 | DA, Session 5 | Q36 | 2 | MCQ | Variance of squared standard normal | [IIT Roorkee master paper, p. 19](https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf#page=19) | [Final key, p. 2](https://gate2025.iitr.ac.in/doc/2025/2025_Key/DA_Keys.pdf#page=2): B |
+| 2026 | DA, Session 8 | Q44 | 2 | MCQ | Variance of a product of independent random variables | [IIT Guwahati master paper, p. 29](https://gate2026.iitg.ac.in/doc/download/2026/QPs/DA.pdf#page=29) | [Final key, p. 2](https://gate2026.iitg.ac.in/doc/download/2026/Keys/DA_Keys.pdf#page=2): A |
+
+Worked derivations: [random-variables-expectation-variance-official-pyqs.md](../../solutions/01-probability-statistics/random-variables-expectation-variance-official-pyqs.md).
+
+### Source provenance — 31 December 2026 audit
+
+- GATE 2027 scope: IIT Madras official DA syllabus, Section 1.
+- 2025 paper and final key: IIT Roorkee official GATE domain.
+- 2026 paper and final key: IIT Guwahati official GATE domain.
+- Question number and question setup: official master papers; session/type/marks/key: official final answer keys.
+- No third-party question bank was used to establish the PYQ identifiers or metadata.
