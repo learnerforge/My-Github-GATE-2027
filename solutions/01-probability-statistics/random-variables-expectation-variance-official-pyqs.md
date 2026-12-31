@@ -21,7 +21,7 @@ Expand each conditional mean:
 =\sum_y\left(\sum_x xP(X=x\mid Y=y)\right)P(Y=y)
 =\sum_x x\sum_y P(X=x,Y=y).
 \]
-The events \\(Y=y\\) partition the sample space, so the inner sum is (P(X=x)). Thus
+The events \(Y=y\) partition the sample space, so the inner sum is (P(X=x)). Thus
 \[
 E[E[X\mid Y]]=\sum_x xP(X=x)=E[X].
 \]
