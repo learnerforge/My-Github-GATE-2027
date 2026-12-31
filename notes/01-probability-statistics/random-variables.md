@@ -165,7 +165,7 @@ The second is the **law of total variance**: average within-group variance plus 
 
 ### Worked example 3 — total variance
 
-Let (Y\) select one of two groups with equal probability. Given (Y=0), let (X\) have mean 1 and variance 4; given (Y=1), let (X\) have mean 3 and variance 4.
+Let (Y) select one of two groups with equal probability. Given (Y=0), let (X) have mean 1 and variance 4; given (Y=1), let (X) have mean 3 and variance 4.
 \[
 E[X]=\tfrac12(1)+\tfrac12(3)=2.
 \]
@@ -195,7 +195,7 @@ These questions were authored for revision and are **not** previous-year GATE qu
 4. (E[X]=2), (E[Y]=4), (\operatorname{Var}(X)=3), (\operatorname{Var}(Y)=6), and (\operatorname{Cov}(X,Y)=-1). Find (\operatorname{Var}(X+Y)).
 5. Given (E[X\mid Y=0]=1), (E[X\mid Y=1]=5), and (P(Y=0)=P(Y=1)=1/2), find (E[X]).
 
-**Answers:** 1. (c=1/9), (E[X]=14/9), (\operatorname{Var}(X)=38/81). 2. (E[X]=7/2), (E[X^2]=91/6), variance (35/12). 3. Mean 1, variance 20. 4. 7. 5. 3.
+**Answers:** 1. (c=1/9), (E[X]=13/9), (\operatorname{Var}(X)=38/81). 2. (E[X]=7/2), (E[X^2]=91/6), variance (35/12). 3. Mean 1, variance 20. 4. 7. 5. 3.
 
 ## 10. GATE traps and revision checklist
 
