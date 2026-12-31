@@ -4,7 +4,7 @@ These are independently written derivations for the official question identifier
 
 ## GATE 2025 DA — Session 5, Q11 (1 mark, MCQ)
 
-**Topic:** Law of total expectation.  
+**Topic:** Law of total expectation.
 For an integrable random variable (X) and conditioning variable (Y), the tower property states
 \[
 E[E[X\mid Y]]=E[X].
@@ -15,7 +15,7 @@ Sources: [official master paper, PDF p. 10](https://gate2025.iitr.ac.in/doc/2025
 
 ## GATE 2025 DA — Session 5, Q20 (1 mark, MCQ)
 
-**Topic:** Mean, covariance and variance under an affine transformation.  
+**Topic:** Mean, covariance and variance under an affine transformation.
 Let (X=aZ+b), where (E[Z]=0) and (\operatorname{Var}(Z)=1). Then
 \[
 E[X]=b,\qquad X-E[X]=aZ,
@@ -31,7 +31,7 @@ Sources: [official master paper, PDF p. 13](https://gate2025.iitr.ac.in/doc/2025
 
 ## GATE 2025 DA — Session 5, Q36 (2 marks, MCQ)
 
-**Topic:** Moments and variance of a squared standard-normal variable.  
+**Topic:** Moments and variance of a squared standard-normal variable.
 If (Z\sim N(0,1)) and (Y=Z^2), then the standard-normal moments are (E[Z^2]=1) and (E[Z^4]=3). Therefore
 \[
 E[Y]=1,\qquad E[Y^2]=3,
@@ -46,7 +46,7 @@ Sources: [official master paper, PDF p. 19](https://gate2025.iitr.ac.in/doc/2025
 
 ## GATE 2026 DA — Session 8, Q44 (2 marks, MCQ)
 
-**Topic:** Variance of a product of independent random variables.  
+**Topic:** Variance of a product of independent random variables.
 Let (X\sim\operatorname{Bernoulli}(0.3)), (Y\sim N(0,100)), independently, and set (W=(2X-1)Y). Since (X\in\{0,1\}),
 \[
 (2X-1)^2=1
