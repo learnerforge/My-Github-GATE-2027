@@ -8,7 +8,7 @@ Official scope: counting; probability axioms/events; independence and mutual exc
 - [Counting — official GATE DA PYQ solutions](../../solutions/01-probability-statistics/counting-official-pyqs.md)
 - [Probability axioms and events](probability-axioms.md)
 - [Conditional probability and Bayes](conditional-probability-bayes.md)
-- [Random variables and expectation](random-variables.md)
+- [Random variables, PMFs, expectation and variance](random-variables.md)
 - [Distributions](distributions.md)
 - [Descriptive statistics and inference](statistics-and-tests.md)
 
