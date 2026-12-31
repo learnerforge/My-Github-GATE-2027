@@ -1,2 +1,2 @@
 day,date,section,topic,status,minutes,attempted,correct,accuracy_percent,confidence_1_to_5,notes_link,pyq_link,revision_due
-
+5,2027-01-01,Probability and Statistics,Random variables; PMF; expectation and variance,notes and PYQ package submitted; learner assessment pending,,,,,,notes/01-probability-statistics/random-variables.md,questions/01-probability-statistics/random-variables-expectation-variance-pyq-map.md,2027-01-03

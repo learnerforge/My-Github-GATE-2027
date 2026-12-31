@@ -16,3 +16,8 @@ This file records actual learner errors only. Do not invent attempts, scores or 
 - Time: correct method but insufficient execution speed.
 
 A blank log is preferable to fabricated performance data.
+
+
+## Day 5 status — 31 December 2026
+
+The random-variables self-assessment and official PYQ solutions have been prepared, but no learner attempt or score has been supplied. Therefore, no question-level error is recorded yet. After the learner attempts the set, record only observed errors using the taxonomy above and assign a real reattempt date.
