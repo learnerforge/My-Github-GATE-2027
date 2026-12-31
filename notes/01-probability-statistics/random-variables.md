@@ -1,6 +1,6 @@
 # Random variables, PMFs, expectation and variance — GATE DA
 
-**Daily-plan topic:** Day 5 — 1 January 2027  
+**Daily-plan topic:** Day 5 — 1 January 2027
 **Official syllabus:** Probability and Statistics — random variables, discrete random variables and probability mass functions. Expectation and variance are core calculations used throughout the listed probability topics.
 
 ## 1. Random variable and support
