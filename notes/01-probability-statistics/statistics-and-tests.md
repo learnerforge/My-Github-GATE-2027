@@ -199,7 +199,7 @@ The covariance term is essential; omitting it is a common error.
 
 ## 9. Concept flow
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
  A[Observed data] --> B[Mean / median / mode]
  A --> C[Spread]
@@ -211,7 +211,7 @@ flowchart TD
  H --> I[Covariance matrix]
  I --> J[Eigenvalues and eigenvectors]
  J --> K[Maximum-variance direction]
-\`\`\`
+```
 
 ## 10. Source provenance
 
