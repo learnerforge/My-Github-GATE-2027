@@ -1,7 +1,7 @@
 # Descriptive statistics, covariance and correlation — GATE DA
 
-**Daily-plan topic:** Day 6 — 2 January 2027  
-**Official syllabus:** GATE 2027 DA, Section 1 (Probability and Statistics): mean, median, mode and standard deviation; correlation and covariance.  
+**Daily-plan topic:** Day 6 — 2 January 2027
+**Official syllabus:** GATE 2027 DA, Section 1 (Probability and Statistics): mean, median, mode and standard deviation; correlation and covariance.
 **Purpose:** concise definitions first, followed by formulas, assumptions, derivations and worked examples. This is study material, not an official GATE question paper.
 
 ## 1. Data, observations and summaries
