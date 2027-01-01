@@ -1,7 +1,7 @@
 # Official GATE DA PYQ map — descriptive statistics, covariance and correlation
 
-**Topic:** Day 6, 2 January 2027.  
-**Scope authority:** GATE 2027 DA, Section 1 (Probability and Statistics): mean, median, mode, standard deviation, correlation and covariance.  
+**Topic:** Day 6, 2 January 2027.
+**Scope authority:** GATE 2027 DA, Section 1 (Probability and Statistics): mean, median, mode, standard deviation, correlation and covariance.
 **Inclusion rule:** question identifier and mathematical setup must be present in an official DA master paper; session, type, marks and accepted answer are checked against the official final answer key. No coaching-site identifier is used.
 
 ## Verified official question
