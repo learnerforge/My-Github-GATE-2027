@@ -219,3 +219,49 @@ flowchart TD
 - Official syllabus landing page (notes revised syllabus notice): https://gate2027.iitm.ac.in/exam_papers_and_syllabus
 - Official-paper mapping and answer-key provenance for this topic are recorded in the companion file under `questions/01-probability-statistics/descriptive-statistics-covariance-correlation-pyq-map.md`.
 - Original practice questions above are authored for study and are not official PYQs.
+
+## 11. Retained syllabus coverage — CLT, confidence intervals and hypothesis tests
+
+The existing sections on inference are retained because they belong to later Day 10 work in the daily plan.
+
+### Central Limit Theorem (CLT)
+For i.i.d. random variables with finite mean \(\mu\) and finite variance \(\sigma^2>0\), the standardized sample mean converges in distribution to the standard normal as \(n\to\infty\):
+\[
+\frac{\bar X-\mu}{\sigma/\sqrt n}\xrightarrow{d}N(0,1).
+\]
+For a sufficiently large sample, this motivates a normal approximation. The required sample size depends on the population distribution and the desired accuracy; there is no universal threshold. Independence (or suitable weak-dependence conditions) and finite variance are important assumptions.
+
+### Confidence intervals
+A confidence-interval procedure with confidence level 95% has 95% long-run coverage under its assumptions. The fixed parameter is not random in the frequentist interpretation; after observing one sample, it is not correct to say that the realised interval has a 95% posterior probability of containing the parameter.
+
+For a normal population with known standard deviation:
+\[
+\bar X\pm z_{1-\alpha/2}\frac{\sigma}{\sqrt n}.
+\]
+When the population is normal and \(\sigma\) is unknown, use the t interval:
+\[
+\bar X\pm t_{n-1,1-\alpha/2}\frac{s}{\sqrt n}.
+\]
+Check whether the problem supplies a known population standard deviation, whether the normal model is justified, and which degrees of freedom apply.
+
+### Hypothesis-testing workflow
+1. State null hypothesis \(H_0\) and alternative \(H_1\).
+2. Choose significance level \(\alpha\) before examining the result.
+3. Select a test statistic and verify its assumptions.
+4. Compute the statistic and p-value (or compare with a critical region).
+5. Reject \(H_0\) if the p-value is at most \(\alpha\); otherwise fail to reject \(H_0\).
+6. Interpret the result in the problem context.
+
+A p-value is the probability, assuming \(H_0\) and the model, of a result at least as extreme as the observed result. It is not the probability that \(H_0\) is true.
+
+### Test families
+- **z-test:** often used for a mean with known population variance, or for justified large-sample approximations.
+- **t-test:** mean inference with estimated variance under the relevant normal-model/design assumptions; degrees of freedom matter.
+- **Chi-square tests:** goodness-of-fit or independence for categorical counts; inspect expected cell-count conditions and independence of observations.
+
+### Errors and power
+- Type I error: reject a true null; its probability is controlled by \(\alpha\) under the test assumptions.
+- Type II error: fail to reject a false null; probability \(\beta\).
+- Power: \(1-\beta\), the probability of rejecting a false null under a specified alternative.
+
+**Common traps:** failing to reject \(H_0\) does not prove it true; statistical significance is not practical significance; select a test using the parameter, sampling design, data type and distributional assumptions.
