@@ -75,3 +75,9 @@ Only the following mappings were included after checking the official master que
 - 2025 paper and final key: IIT Roorkee official domain.
 - Audit date: 2026-12-29.
 - No 2026 question is added for this specific subtopic in this change; no candidate-console ordering is inferred.
+
+## Bernoulli, binomial and discrete uniform distributions
+
+- [Verified official PYQ map — GATE 2025 DA Q61](discrete-distributions-pyq-map.md)
+- [Step-by-step official PYQ solution](../../solutions/01-probability-statistics/discrete-distributions-official-pyqs.md)
+- [Original practice with worked answers (not PYQs)](../../solutions/01-probability-statistics/discrete-distributions-original-practice.md)
