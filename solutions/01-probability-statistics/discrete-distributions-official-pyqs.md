@@ -1,6 +1,6 @@
 # Worked solution — GATE DA 2025 Q61: binomial expectation
 
-**Official source:** GATE 2025 DA master paper, Q61, printed page 32: https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf#page=32  
+**Official source:** GATE 2025 DA master paper, Q61, printed page 32: https://gate2025.iitr.ac.in/doc/2025/2025_QP/DA.pdf#page=32
 **Official final key:** https://gate2026.iitg.ac.in/doc/download/2025_Key/DA_Keys.pdf#page=2
 
 ## Step 1 — Translate the experiment
