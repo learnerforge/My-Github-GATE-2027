@@ -1,7 +1,7 @@
 # Day 7 revision and progress — Bernoulli, binomial and discrete uniform
 
-**Planned focus:** 3 January 2027 in DAILY-PLAN.md.  
-**Materials prepared:** 1 January 2027.  
+**Planned focus:** 3 January 2027 in DAILY-PLAN.md.
+**Materials prepared:** 1 January 2027.
 **Scope:** GATE DA Section 1 discrete distributions; this entry does not mark learner mastery.
 
 ## Completion evidence
