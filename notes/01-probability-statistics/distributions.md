@@ -1,7 +1,7 @@
 # Discrete distributions: Bernoulli, binomial and discrete uniform
 
-**GATE DA Section 1 — Probability and Statistics**  
-**Study sequence:** Day 7 in the repository plan.  
+**GATE DA Section 1 — Probability and Statistics**
+**Study sequence:** Day 7 in the repository plan.
 **Scope:** Bernoulli, binomial and discrete uniform distributions. Poisson is covered in the later distribution block; it is included here only for contrast.
 
 ## 1. Random experiment and support
