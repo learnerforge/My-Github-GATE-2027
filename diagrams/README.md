@@ -17,3 +17,6 @@ All diagrams are authored as Mermaid so they remain editable in GitHub and can b
 - Label arrows and decision branches; define non-obvious symbols.
 - Keep each diagram focused and test Mermaid syntax.
 - Put the diagram in the topic note and link it here when it is reusable.
+## Day 9 — normal, t, chi-square and conditional PDF
+
+- [Day 9 explanatory diagrams and text fallbacks](normal-t-chi-square-day9.md)
