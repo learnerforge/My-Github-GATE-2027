@@ -75,3 +75,9 @@ Only the following mappings were included after checking the official master que
 - 2025 paper and final key: IIT Roorkee official domain.
 - Audit date: 2026-12-29.
 - No 2026 question is added for this specific subtopic in this change; no candidate-console ordering is inferred.
+
+## Day 9 — normal, t, chi-square and conditional PDF
+
+- [Official PYQ map](normal-t-chi-square-pyq-map.md)
+- [Official Q53 worked solution](../../solutions/01-probability-statistics/normal-t-chi-square-official-pyqs.md)
+- [Original practice worked solutions — not PYQs](../../solutions/01-probability-statistics/normal-t-chi-square-original-practice-worked.md)
