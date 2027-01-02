@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day 9 self-assessment: normal, t, chi-square and conditional PDF</title>
+<style>
+body{font:1rem/1.55 system-ui,sans-serif;max-width:54rem;margin:2rem auto;padding:0 1rem;color:#17202a}
+fieldset{margin:1.2rem 0;padding:1rem;border:1px solid #697586;border-radius:.4rem}
+legend{font-weight:700;padding:0 .3rem}
+label{display:block;margin:.45rem 0}
+button{font:inherit;padding:.55rem .9rem;margin:.6rem .4rem .6rem 0}
+:focus-visible{outline:3px solid #1459a6;outline-offset:3px}
+.feedback{padding:.5rem;border-left:3px solid #697586;margin-top:.5rem}
+#status{font-weight:700;min-height:1.5em}
+</style>
+</head>
+<body>
+<main>
+<h1>Day 9 — normal, t, chi-square and conditional PDF</h1>
+<p>Choose one answer for each question, then select Check answers. Explanations are available below each question even when scripting is disabled.</p>
+<form id="quiz">
+<fieldset data-answer="b">
+<legend>1. If X~N(μ,σ²), what is the standardisation?</legend>
+<label><input type="radio" name="q1" value="a"> (X−μ)/σ²</label>
+<label><input type="radio" name="q1" value="b"> (X−μ)/σ</label>
+<label><input type="radio" name="q1" value="c"> (X−σ)/μ</label>
+<p class="feedback"><strong>Explanation:</strong> subtract the mean and divide by the standard deviation σ, not the variance σ².</p>
+</fieldset>
+<fieldset data-answer="a">
+<legend>2. The square of one standard normal variable follows:</legend>
+<label><input type="radio" name="q2" value="a"> χ² with 1 degree of freedom</label>
+<label><input type="radio" name="q2" value="b"> χ² with 2 degrees of freedom</label>
+<label><input type="radio" name="q2" value="c"> t with 1 degree of freedom</label>
+<p class="feedback"><strong>Explanation:</strong> χ²ν is the sum of ν independent squared standard normals. One square means ν=1.</p>
+</fieldset>
+<fieldset data-answer="c">
+<legend>3. For iid normal observations, the residual sum Σ(Xᵢ−X̄)²/σ² has which distribution?</legend>
+<label><input type="radio" name="q3" value="a"> χ² with n degrees of freedom</label>
+<label><input type="radio" name="q3" value="b"> t with n−1 degrees of freedom</label>
+<label><input type="radio" name="q3" value="c"> χ² with n−1 degrees of freedom</label>
+<p class="feedback"><strong>Explanation:</strong> estimating the sample mean removes one degree of freedom; the residual projection has rank n−1.</p>
+</fieldset>
+<fieldset data-answer="b">
+<legend>4. If T~tν, what is its lower α quantile in terms of the upper quantile?</legend>
+<label><input type="radio" name="q4" value="a"> tα,ν = t1−α,ν</label>
+<label><input type="radio" name="q4" value="b"> tα,ν = −t1−α,ν</label>
+<label><input type="radio" name="q4" value="c"> tα,ν = 1/t1−α,ν</label>
+<p class="feedback"><strong>Explanation:</strong> the t density is symmetric around zero, so corresponding lower and upper quantiles have equal magnitude and opposite signs.</p>
+</fieldset>
+<fieldset data-answer="a">
+<legend>5. To obtain fY(y) from fX,Y(x,y), what should be done?</legend>
+<label><input type="radio" name="q5" value="a"> Integrate over all x allowed by the joint support at that y</label>
+<label><input type="radio" name="q5" value="b"> Divide by y</label>
+<label><input type="radio" name="q5" value="c"> Differentiate with respect to x</label>
+<p class="feedback"><strong>Explanation:</strong> the marginal density is the integral of the joint density over the other variable's complete admissible support. The limits can depend on y.</p>
+</fieldset>
+<button type="button" id="check">Check answers</button>
+<button type="reset">Reset answers</button>
+<p id="status" role="status" aria-live="polite"></p>
+</form>
+<section aria-labelledby="fallback">
+<h2 id="fallback">Static answer fallback</h2>
+<ol>
+<li><strong>B.</strong> Divide X−μ by σ.</li>
+<li><strong>A.</strong> One squared standard normal gives χ²₁.</li>
+<li><strong>C.</strong> The residual projection has rank n−1.</li>
+<li><strong>B.</strong> Symmetry gives tα,ν=−t1−α,ν.</li>
+<li><strong>A.</strong> Integrate the joint density over the allowed x-support.</li>
+</ol>
+<p>JavaScript is used only for scoring. The answer explanations and answer key above remain available without JavaScript.</p>
+</section>
+</main>
+<script>
+const form=document.getElementById('quiz');
+document.getElementById('check').addEventListener('click',()=>{
+ let score=0;
+ const groups=[...form.querySelectorAll('fieldset')];
+ groups.forEach((group)=>{
+  const selected=group.querySelector('input:checked');
+  const correct=selected && selected.value===group.dataset.answer;
+  if(correct) score++;
+  const feedback=group.querySelector('.feedback');
+  feedback.setAttribute('aria-label',correct?'Correct answer':'Explanation and correct answer');
+ });
+ document.getElementById('status').textContent='Score: '+score+' out of '+groups.length+'. Review the explanations and static answer key.';
+});
+form.addEventListener('reset',()=>{document.getElementById('status').textContent='Answers reset.';});
+</script>
+</body>
+</html>
