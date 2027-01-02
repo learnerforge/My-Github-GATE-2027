@@ -9,7 +9,8 @@ Official scope: counting; probability axioms/events; independence and mutual exc
 - [Probability axioms and events](probability-axioms.md)
 - [Conditional probability and Bayes](conditional-probability-bayes.md)
 - [Random variables and expectation](random-variables.md)
-- [Distributions](distributions.md)
+- [Discrete distributions — Bernoulli, binomial and discrete uniform](distributions.md)
+- [Continuous distributions — PDFs/CDFs, uniform, exponential and Poisson](continuous-distributions.md)
 - [Descriptive statistics and inference](statistics-and-tests.md)
 
 ## Learning loop
