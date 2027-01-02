@@ -9,7 +9,7 @@ Official scope: counting; probability axioms/events; independence and mutual exc
 - [Probability axioms and events](probability-axioms.md)
 - [Conditional probability and Bayes](conditional-probability-bayes.md)
 - [Random variables and expectation](random-variables.md)
-- [Distributions](distributions.md)
+- [Discrete and continuous distributions: Day 7 and Day 8](distributions.md)
 - [Descriptive statistics and inference](statistics-and-tests.md)
 
 ## Learning loop
