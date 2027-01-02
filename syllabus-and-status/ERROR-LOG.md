@@ -16,3 +16,7 @@ This file records actual learner errors only. Do not invent attempts, scores or 
 - Time: correct method but insufficient execution speed.
 
 A blank log is preferable to fabricated performance data.
+
+## Day 9 review prompts — not recorded learner errors
+
+No learner attempt has been submitted for normal, Student's t, chi-square or conditional PDF. Therefore no error row is added. When an attempt occurs, classify observed mistakes using the existing taxonomy; likely concepts to inspect include standardisation, tail symmetry, degrees of freedom and conditional-support bounds.

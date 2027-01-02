@@ -1,2 +1,2 @@
 day,date,section,topic,status,minutes,attempted,correct,accuracy_percent,confidence_1_to_5,notes_link,pyq_link,revision_due
-
+9,2027-01-05,Probability and Statistics,Normal t chi-square and conditional PDF,materials-prepared,,,,,notes/01-probability-statistics/normal-t-chi-square-conditional-pdf.md,questions/01-probability-statistics/normal-t-chi-square-pyq-map.md,2027-01-07
